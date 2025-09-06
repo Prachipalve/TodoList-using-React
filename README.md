@@ -1,12 +1,50 @@
-# React + Vite
+React Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, minimal, and powerful React Todo Application to help you manage your daily tasks efficiently.
+Stay organized, mark tasks as done, add or remove todos easily—all with a productive user experience and stylish design.
 
-Currently, two official plugins are available:
+✨ Features
+- Add, update, and delete tasks effortlessly
+- Mark todos as completed
+- Beautiful responsive UI with gradient backgrounds
+- Modern React hooks (useState)
+- Component-based structure for scalability
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+📋 Getting Started
+Prerequisites
+npm 
 
-## Expanding the ESLint configuration
+Installation
+1. Clone the repository
+bash
+git clone https://github.com/yourusername/your-repo-name.git
+cd your-repo-name
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+2. Install dependencies
+bash
+npm install
+
+3. Run the application
+bash
+npm start
+The app will be running at http://localhost:5173.
+
+🗂️ Project Structure
+src ─>  (TodoList.jsx ─ LandingPage.jsx ─ LandingPage.css)
+- LandingPage.jsx: Main landing and feature page, toggles Todo view
+- TodoList.jsx: Todo management component
+- LandingPage.css: Modern, gradient-style CSS
+
+🧑‍💻 Usage
+- Click Get Started to begin managing your tasks.
+- Add a new task using the input box and "Add task" button.
+- Mark tasks as complete/incomplete or delete them anytime.
+
+📸 Screenshots
+
+<img width="1754" height="900" alt="Screenshot 2025-09-06 210024" src="https://github.com/user-attachments/assets/7c46a3b2-8bca-4a69-9ca3-a4a572e3efbc" />
+
+<img width="1108" height="896" alt="Screenshot 2025-09-06 210120" src="https://github.com/user-attachments/assets/917a1466-41e3-4bd2-a374-9fa5bc6cd07e" />
+
+
+Built with ❤️ using React.
